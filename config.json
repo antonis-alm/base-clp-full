@@ -1,0 +1,36 @@
+{
+    "chain": "base",
+    "protocol": "uniswap_v3",
+    "pool": "WETH/USDC/500",
+    "base_token": "WETH",
+    "quote_token": "USDC",
+    "range_half_width_pct": "0.003",
+    "rebalance_tolerance_pct": "0.02",
+    "swap_half_excess_fraction": "0.5",
+    "swap_max_slippage": "0.005",
+    "weth_reserve": "0.0001",
+    "usdc_reserve": "0.10",
+    "min_total_deploy_usd": "10",
+    "force_action": "",
+    "force_swap_usd": "5",
+    "force_position_id": null,
+    "token_funding": [
+        {
+            "symbol": "WETH",
+            "address": "0x4200000000000000000000000000000000000006",
+            "amount": "20",
+            "amount_type": "usd"
+        },
+        {
+            "symbol": "USDC",
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "amount": "3",
+            "amount_type": "usd"
+        }
+    ],
+    "anvil_funding": {
+        "ETH": 5,
+        "WETH": 3,
+        "USDC": 15000
+    }
+}

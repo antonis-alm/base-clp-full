@@ -1,0 +1,10 @@
+[project]
+name = "base_clp_full"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "almanak>=2.16.1rc9",
+]
+
+[tool.almanak.run]
+interval = 60
