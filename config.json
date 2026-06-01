@@ -4,7 +4,7 @@
     "pool": "WETH/USDC/500",
     "base_token": "WETH",
     "quote_token": "USDC",
-    "range_half_width_pct": "0.003",
+    "range_half_width_pct": "0.006",
     "rebalance_tolerance_pct": "0.02",
     "swap_half_excess_fraction": "0.5",
     "swap_max_slippage": "0.005",
