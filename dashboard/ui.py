@@ -2,11 +2,25 @@ from __future__ import annotations
 
 from typing import Any
 
-from almanak.framework.dashboard.templates import (
-    get_uniswap_v3_config,
-    prepare_lp_session_state,
-    render_lp_dashboard,
-)
+try:
+    from almanak.framework.dashboard.templates import (
+        get_uniswap_v3_config,
+        prepare_lp_session_state,
+        render_lp_dashboard,
+    )
+except ModuleNotFoundError as exc:
+    if exc.name != "streamlit":
+        raise
+
+    def _missing_streamlit(*args, **kwargs):
+        raise ModuleNotFoundError(
+            "streamlit is required for dashboard rendering. "
+            "Install streamlit to use dashboard UI features."
+        )
+
+    get_uniswap_v3_config = _missing_streamlit
+    prepare_lp_session_state = _missing_streamlit
+    render_lp_dashboard = _missing_streamlit
 
 _FEE_BPS_TO_PCT = {
     "100": "0.01%",
